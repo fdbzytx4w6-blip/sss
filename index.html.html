@@ -1,0 +1,162 @@
+<style>
+    @font-face {
+        font-family: "HCo Gotham SSm";
+        src: url('GothamSSmMedium.woff2') format("woff2");
+        font-weight: 500;
+        font-style: normal;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "HCo Gotham SSm", sans-serif;
+        background-color: #f4f4f4;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    .header {
+        background-color: #0074bd; 
+        height: 40px;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        color: #ffffff;
+        box-sizing: border-box;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 1001;
+    }
+
+    .header-left-group {
+        display: flex;
+        align-items: center;
+        height: 100%;
+    }
+
+    .hamburger-img {
+        width: 30px;
+        margin-right: 10px;
+        cursor: pointer;
+    }
+
+    .logo-img {
+        height: 30px;
+        margin-right: 15px;
+    }
+
+    .nav-link, .nav-item-static {
+        font-size: 15px;
+        font-weight: 500;
+        color: #ffffff;
+        text-decoration: none;
+        margin-right: 18px;
+        margin-top: -1px;
+        cursor: pointer;
+    }
+
+    .search-container {
+        position: relative;
+        width: 280px;
+        margin-left: 5px;
+        display: flex;
+        align-items: center;
+    }
+
+    .search-input {
+        width: 100%;
+        height: 29px; 
+        border-radius: 3px;
+        border: 1px solid #b8b8b8;
+        padding: 0 42px 0 10px; 
+        font-family: inherit;
+        font-size: 14px;
+        outline: none;
+        box-sizing: border-box;
+        background-color: #ffffff;
+    }
+
+    .search-icon-img {
+        position: absolute;
+        right: 8px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 24px;
+        pointer-events: none;
+    }
+
+    .header-right {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .user-age-tag {
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+        color: white;
+        white-space: nowrap;
+    }
+
+    .user-age-tag:hover {
+        text-decoration: underline;
+    }
+
+    .stat-group {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 15px;
+        font-weight: 500;
+    }
+
+    .robux-icon-img {
+        width: 28px;
+        height: 28px;
+        content: url('icon.robux');
+    }
+
+    .tix-icon-img {
+        width: 32px;
+        height: 32px;
+        content: url('icon.tix');
+    }
+
+    .settings-icon-img {
+        width: 32px;
+        height: 32px;
+        cursor: pointer;
+        content: url('icon.settings');
+    }
+</style>
+
+<header class="header">
+    <div class="header-left-group">
+        <img src="https://i.postimg.cc/j5Gmx71w/Screenshot-2026-01-19-142457-removebg-preview.png" class="hamburger-img">
+        <img src="favicon.ico" class="logo-img">
+        <a href="#" class="nav-link">Games</a>
+        <a href="#" class="nav-link">Catalog</a>
+        <a href="#" class="nav-link">Create</a>
+        <span class="nav-item-static">Download</span>
+        
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="Search" autocomplete="off">
+            <img src="https://i.postimg.cc/Hk5C6nbZ/icon_search2_2x.png" class="search-icon-img">
+        </div>
+    </div>
+
+    <div class="header-right">
+        <div class="user-age-tag">Guest: 13+</div>
+        <div class="stat-group">
+            <img class="robux-icon-img">
+            <span>0</span>
+        </div>
+        <div class="stat-group">
+            <img class="tix-icon-img">
+            <span>0</span>
+        </div>
+        <img class="settings-icon-img">
+    </div>
+</header>
